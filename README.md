@@ -1,0 +1,4 @@
+# assignment3_os
+
+This project focuses on extending the memory management capabilities of the xv6 operating system. The main goal is to understand and implement virtual memory mechanisms, including page allocation, paging, and page replacement policies. As part of the assignment, a user-space stack-based memory allocator was implemented, enforcing a strict LIFO allocation discipline and interacting with the kernel only through the sbrk system call. In addition, paging support was added to the xv6 kernel by enabling pages to be swapped out to secondary storage and retrieved on demand when page faults occur. The project also required implementing several page replacement algorithms, such as NFUA, LAPA, and Second-Chance FIFO, and integrating them into the kernel using compile-time configuration. Through these tasks, the assignment provides practical experience with virtual memory, page faults, swapping, and memory management policies in an operating system.
+
